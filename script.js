@@ -2,8 +2,7 @@
 const products = [
     { id: 1, name: "Smart Watch", price: 59, img: "images/watch.jpg" },
     { id: 2, name: "Headphones", price: 30, img: "images/headphones.jpg" },
-    { id: 3, name: "Shoes", price: 80, img: "images/shoes.jpg" },
-    { id: 4, name: "Backpack", price: 40, img: "images/bag.jpg" }
+   
 ];
 
 let cart = [];
